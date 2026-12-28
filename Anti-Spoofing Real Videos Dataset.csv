@@ -1,0 +1,21 @@
+set_id,gender,age,country,ethnicity,ethnicity_group,attack_type,attack_group,is_attack,capture_device_brand,capture_device_model,capture_device_raw,capture_device_type,duration_sec,face_height,face_width,file_role,image_height,image_pixels,image_width,video_height,video_width
+0001e96803--6220829d47557b67fe55e21e,Female,30,KE,African,African,real,Real,FALSE,OPPO,A52,Oppo A52,phone,,1750,1101,live_selfie,4608,15925248,3456,,
+0001e96803--6220829d47557b67fe55e21e,Female,30,KE,African,African,real,Real,FALSE,OPPO,A52,Oppo A52,phone,8.06,,,live_video,,,,480,720
+0001e96803--622202d27c1555566e2bf750,Male,22,KE,African,African,real,Real,FALSE,Tecno,POP 2 Plus,Tecno BA2,phone,,1105,799,live_selfie,3264,7990272,2448,,
+0001e96803--622202d27c1555566e2bf750,Male,22,KE,African,African,real,Real,FALSE,Tecno,POP 2 Plus,Tecno BA2,phone,11.36,,,live_video,,,,1088,1920
+0001e96803--6249635c9ce7726374360d37,Male,43,RU,European,European,real,Real,FALSE,Honor,10I,Honor 10i,,,3266,2270,live_selfie,6528,31961088,4896,,
+0001e96803--6249635c9ce7726374360d37,Male,43,RU,European,European,real,Real,FALSE,Honor,10I,Honor 10i,,17.09,,,live_video,,,,920,1920
+0001e96803--6255cac1e2e2307da7485265,Female,19,IN,South Asian,Asian,real,Real,FALSE,Realme,2 Pro,Realme 2pro,phone,,1739,1251,live_selfie,4608,9796608,2126,,
+0001e96803--6255cac1e2e2307da7485265,Female,19,IN,South Asian,Asian,real,Real,FALSE,Realme,2 Pro,Realme 2pro,phone,8.34,,,live_video,,,,720,480
+0001e96803--6280c7a217095578b628476e,Female,51,RU,European,European,real,Real,FALSE,Samsung,Galaxy J4,Galaxy J4 SM-J400F,phone,,768,548,live_selfie,2576,4976832,1932,,
+0001e96803--6280c7a217095578b628476e,Female,51,RU,European,European,real,Real,FALSE,Samsung,Galaxy J4,Galaxy J4 SM-J400F,phone,9.41,,,live_video,,,,1080,1920
+0001e96803--62c2e703df3d2d47d3510eee,Female,19,TR,Middle Eastern,Middle Eastern,real,Real,FALSE,Xiaomi,Redmi Note 8 Pro,Redmi note 8 pro,phone,,2464,1715,live_selfie,5184,20113920,3880,,
+0001e96803--62c2e703df3d2d47d3510eee,Female,19,TR,Middle Eastern,Middle Eastern,real,Real,FALSE,Xiaomi,Redmi Note 8 Pro,Redmi note 8 pro,phone,7.07,,,live_video,,,,1080,1920
+0001e96803--63035ceb4eb2630d86e13039,Male,26,TR,Middle Eastern,Middle Eastern,real,Real,FALSE,Xiaomi,Redmi Note 9 Pro,Xiaomi red mi note 9 pro,phone,,2521,1646,live_selfie,4608,15925248,3456,,
+0001e96803--63035ceb4eb2630d86e13039,Male,26,TR,Middle Eastern,Middle Eastern,real,Real,FALSE,Xiaomi,Redmi Note 9 Pro,Xiaomi red mi note 9 pro,phone,5.95,,,live_video,,,,1920,1080
+0001e96803--632a5f5e07a0ad26e07c5b4b,Male,56,BR,Hispanic,Hispanic,real,Real,FALSE,Xiaomi,Undetermined,Xaiomi,,,1839,1258,live_selfie,4224,13246464,3136,,
+0001e96803--632a5f5e07a0ad26e07c5b4b,Male,56,BR,Hispanic,Hispanic,real,Real,FALSE,Xiaomi,Undetermined,Xaiomi,,7.38,,,live_video,,,,1920,1080
+0001e96803--634715d11636364d9098e15e,Female,41,PA,Hispanic,Hispanic,real,Real,FALSE,Apple,iPhone 8 Plus,iPhone 8 Plus,phone,,1483,1037,live_selfie,3088,7164160,2320,,
+0001e96803--634715d11636364d9098e15e,Female,41,PA,Hispanic,Hispanic,real,Real,FALSE,Apple,iPhone 8 Plus,iPhone 8 Plus,phone,15.91,,,live_video,,,,480,360
+0001e96803--6347694dc4af1e6eafbd8764,Male,32,PK,South Asian,Asian,real,Real,FALSE,Samsung,Undetermined,Samsung,,,1520,1065,live_selfie,2608,5101248,1956,,
+0001e96803--6347694dc4af1e6eafbd8764,Male,32,PK,South Asian,Asian,real,Real,FALSE,Samsung,Undetermined,Samsung,,7.25,,,live_video,,,,1920,1080
